@@ -1,9 +1,20 @@
 diploiVersion: v1.0
 components:
-  - name: web
-    folder: .
-    type: custom
-    ports:
-      - name: http
+  - name: Node.js
+    identifier: node
+    folder: /
+    package: https://github.com/diploi/component-nodejs#v24.14.0
+    hosts:
+      - name: Node.js
+        identifier: app
         port: 8080
-        protocol: http
+
+
+
+
+
+
+
+
+
+
