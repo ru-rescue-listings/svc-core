@@ -1,0 +1,9 @@
+diploiVersion: v1.0
+components:
+  - name: web
+    folder: .
+    type: custom
+    ports:
+      - name: http
+        port: 8080
+        protocol: http
